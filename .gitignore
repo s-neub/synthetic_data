@@ -1,0 +1,6 @@
+/.venv
+/modelop/
+modelop/*
+/monitors/
+monitors/*
+

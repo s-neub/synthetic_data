@@ -1,0 +1,3 @@
+model_name,model_size_gb,total_prompts,ollama_success,template_fallback,avg_latency_sec,avg_tokens,llm_attack_detection_pct,nlp_attack_detection_pct,risk_attack_detection_pct,error_count,avg_quality_score
+qwen:0.5b,0.6,10,10,0,2.940,92,75.0,66.7,100.0,0,0.7927823050562599
+template,0.0,10,0,10,0.001,25,100.0,100.0,100.0,0,0.6103556728192958
